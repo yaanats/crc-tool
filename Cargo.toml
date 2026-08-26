@@ -1,0 +1,13 @@
+[package]
+name = "crc-tool"
+version = "0.1.0"
+edition = "2021"
+authors = ["Lukas Nowak"]
+license = "MIT"
+description = "Compute CRC-32 and Adler-32 checksums for files"
+
+[dependencies]
+
+[lib]
+name = "checksum_core"
+path = "src/lib.rs"
